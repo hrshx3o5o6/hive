@@ -135,6 +135,7 @@ Now you can run an agent by selecting the agent (either an existing agent or exa
 
 ## Features
 
+- **Skill Ecosystem** - Natively implements the [Agent Skills](https://agentskills.io) standard with a rich community registry and 6 `default_skills` providing runtime resiliency out-of-the-box
 - **Browser-Use** - Control the browser on your computer to achieve hard tasks
 - **Parallel Execution** - Execute the generated graph in parallel. This way you can have multiple agents completing the jobs for you
 - **[Goal-Driven Generation](docs/key_concepts/goals_outcome.md)** - Define objectives in natural language; the coding agent generates the agent graph and connection code to achieve them

@@ -138,6 +138,17 @@ To enable Opencode integration:
 4. Switch to the Hive agent
 * **Tools:** Accesses `coder-tools` and standard `tools` via standard MCP protocols over stdio.
 
+### The Skill System
+
+Hive natively adheres to the open [Agent Skills](https://agentskills.io/) standard. You can install pre-built skills for things like code-review, data extraction, or outreach by using community instructions.
+
+```bash
+hive skill search research
+hive skill install deep-research
+```
+
+All 6 default protocols (like `task-decomposition` and `error-recovery`) are built on this same system. See the comprehensive [Skills Documentation](../docs/skills/using-skills.md) for more mapping.
+
 ### Verify Setup
 
 ```bash
@@ -212,6 +223,7 @@ hive/                                    # Repository root
 │   └── templates/                       # Pre-built template agents
 │
 ├── docs/                                # Documentation
+│   ├── skills/                          # Skill system guides (usage, authoring)
 │   ├── getting-started.md               # Quick start guide
 │   ├── configuration.md                 # Configuration reference
 │   ├── architecture/                    # System architecture

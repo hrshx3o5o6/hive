@@ -1,5 +1,18 @@
 # Release Notes
 
+## Unreleased
+
+### Skill System & Community Registry
+
+Hive now natively implements the open [Agent Skills](https://agentskills.io) standard, allowing agents to dynamically load and utilize specialized community prompts for tasks like code review, deep research, and issue triage.
+
+- **Community Registry**: Search and install skills directly from the CLI (`hive skill search`, `hive skill install`).
+- **Default Skills for Resiliency**: Adds 6 built-in `default_skills` (including error-recovery, task-decomposition, and structured-notes) that provide operational baseline protocols out-of-the-box.
+- **Portability**: Fully compatible with existing Agent Skills ecosystems like Claude Code. 
+- **Documentation**: A brand new [documentation suite](docs/skills/using-skills.md) on authoring, evaluating, and using skills!
+
+---
+
 ## v0.7.1
 
 **Release Date:** March 13, 2026

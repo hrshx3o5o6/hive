@@ -43,6 +43,9 @@ Focused on the tool ecosystem — testing, documenting, and building integration
 | **Write docs**        | `bounty:docs`     | 20     | Write a README following the [template](templates/tool-readme-template.md) |
 | **Code contribution** | `bounty:code`     | 30     | Add health checker, fix a bug, or improve an integration                   |
 | **New integration**   | `bounty:new-tool` | 75     | Build a complete integration from scratch                                  |
+| **New skill**         | `bounty:skill`    | 75     | Submit a new functional skill to the registry                              |
+| **Skill improvement** | `bounty:skill`    | 30     | Improve an existing registry skill via PR                                  |
+| **Skill evals/docs**  | `bounty:skill`    | 20     | Add structural evaluation tests or documentation to a skill                |
 
 Promoting a tool from unverified to verified is the final step — submit a PR moving it from `_register_unverified()` to `_register_verified()` after the [promotion checklist](promotion-checklist.md) is complete.
 
@@ -105,6 +108,7 @@ General contributions to the framework, docs, tests, and infrastructure — not 
 | `bounty:docs`       | `#FBCA04` (yellow) | Write or improve documentation          |
 | `bounty:code`       | `#D93F0B` (orange) | Health checker, bug fix, or improvement |
 | `bounty:new-tool`   | `#6F42C1` (purple) | Build a new integration from scratch    |
+| `bounty:skill`      | `#E83D8E` (pink)   | Author or improve an Agent Skill        |
 
 ### Standard bounty labels
 
